@@ -26,4 +26,5 @@ public class RegistrationService {
         System.out.println("-----------------------------------");
     }
 }
+System.out.primt
 
